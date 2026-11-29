@@ -22,6 +22,7 @@ def yd(p): return YD+urllib.parse.quote(p)
 WORKS=[
  ('reklama-ava-group','AVA Group','ads','Реклама','1:29','h',True,V+'/Рекламные ролики & фильмы/РЕКЛАМА_AVA_Group.mp4',''),
  ('reklama-rzhd-sochi-biznes-zal','РЖД · Сочи — бизнес-зал','ads','Реклама','1:51','h',True,V+'/Рекламные ролики & фильмы/РЕКЛАМА_РЖД_СОЧИ_Бизнес зал.mp4',''),
+ ('reportazh-ogorod-semka-oblozhek','«Огород» — съёмка обложек','event','Репортаж','0:40','h',True,'',''),
  ('reportazh-zhk-pobeda-9-maya','ЖК «Победа» — 9 мая','event','Репортаж','1:16','h',True,V+'/Рекламные ролики & фильмы/РЕПОРТАЖ_ЖК «ПОБЕДА» 9 мая.mp4',''),
  ('kazachya-svadba-klip','«Казачья свадьба»','clip','Клип','3:53','h',False,V+'/Клипы/Казачья свадьба_клип.mp4',''),
  ('rils-studiya','Reels · «Студия»','reels','Reels','0:46','v',True,V+'/REELS/РИЛС_СТУДИЯ.mp4',''),
