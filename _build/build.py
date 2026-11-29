@@ -21,10 +21,8 @@ def yd(p): return YD+urllib.parse.quote(p)
 # (slug, title, category, cat-label, duration, orientation, local?, yandex path, note)
 WORKS=[
  ('reklama-ava-group','AVA Group','ads','Реклама','1:29','h',True,V+'/Рекламные ролики & фильмы/РЕКЛАМА_AVA_Group.mp4',''),
- ('reklama-insiti-rolik','Инсити','ads','Реклама','1:29','h',True,V+'/Рекламные ролики & фильмы/РЕКЛАМА_Инсити_ролик.mp4',''),
  ('reklama-rzhd-sochi-biznes-zal','РЖД · Сочи — бизнес-зал','ads','Реклама','1:51','h',True,V+'/Рекламные ролики & фильмы/РЕКЛАМА_РЖД_СОЧИ_Бизнес зал.mp4',''),
  ('reportazh-zhk-pobeda-9-maya','ЖК «Победа» — 9 мая','event','Репортаж','1:16','h',True,V+'/Рекламные ролики & фильмы/РЕПОРТАЖ_ЖК «ПОБЕДА» 9 мая.mp4',''),
- ('reklama-pab-mira-h-chernyy-kot','Паб «Мира» × «Чёрный кот»','ads','Реклама','1:01','h',True,V+'/Рекламные ролики & фильмы/РЕКЛАМА_Паб Мира Х Черный кот.mp4',''),
  ('kazachya-svadba-klip','«Казачья свадьба»','clip','Клип','3:53','h',False,V+'/Клипы/Казачья свадьба_клип.mp4',''),
  ('rils-studiya','Reels · «Студия»','reels','Reels','0:46','v',True,V+'/REELS/РИЛС_СТУДИЯ.mp4',''),
  ('rils-10','Reels № 10','reels','Reels','0:30','v',True,V+'/REELS/РИЛС 10.mp4',''),
