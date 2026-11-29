@@ -1,0 +1,28 @@
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python bytecode from _build/build.py
+__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+.env.*
+
+# Netlify CLI local state
+.netlify/
+
+# Logs
+*.log
