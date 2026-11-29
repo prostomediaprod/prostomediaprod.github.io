@@ -78,4 +78,6 @@ for _title,_img in SVC_BG.items():
 tg=(f'<a class="cbtn cbtn--main" href="https://t.me/{TELEGRAM}" target="_blank" rel="noopener"><span class="cbtn__k">Telegram</span><span class="cbtn__v">@{TELEGRAM} ↗</span></a>\n      ' if TELEGRAM else '')
 out=out.replace('{{TELEGRAM}}',tg).replace('{{PHONE_MAIN}}','' if TELEGRAM else ' cbtn--main')
 open(os.path.join(ROOT,'index.html'),'w',encoding='utf-8').write(out)
-print('ok',len(cards),len(photos))
+films=open(os.path.join(ROOT,'_build','dokumentalnye-filmy.tpl.html'),encoding='utf-8').read()
+open(os.path.join(ROOT,'dokumentalnye-filmy.html'),'w',encoding='utf-8').write(films)
+print('ok',len(cards),len(photos),'films')
