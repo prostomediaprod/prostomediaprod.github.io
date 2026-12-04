@@ -16,7 +16,7 @@
     '<div class="intro__veil"></div>'+
     '<div class="intro__stage"><canvas width="'+W+'" height="'+H+'" aria-hidden="true"></canvas></div>'+
     '<button class="intro__btn" type="button">Зажмите</button>'+
-    '<p class="intro__hint">Удерживайте, чтобы нарисовать логотип</p>';
+    '<p class="intro__hint">Зажмите, чтобы зайти на сайт</p>';
   document.body.appendChild(intro);
   document.body.classList.add('intro-on');
 
