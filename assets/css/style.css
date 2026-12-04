@@ -252,3 +252,13 @@ button{font:inherit;color:inherit}
 .film-links a{font-weight:700;text-decoration:none;border-bottom:2px solid currentColor}
 .films__note{max-width:68ch;color:var(--cream-dim);margin:-18px 0 28px}
 .films__note a,.films .h2 a{color:var(--cream);text-decoration:none;border-bottom:2px solid var(--red)}
+
+/* homepage hold-to-draw intro */
+body.intro-on{overflow:hidden}
+.intro{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px 16px calc(24px + env(safe-area-inset-bottom));background:#161919;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:opacity .6s ease}
+.intro.is-done{opacity:0;pointer-events:none}
+.intro__stage{width:min(680px,92vw);max-height:58svh}
+.intro__stage canvas{width:100%;height:auto;max-height:58svh;display:block}
+.intro__btn{appearance:none;border:0;cursor:pointer;color:#fff;background:linear-gradient(120deg,#ed3f10 0%,#f40000 100%);font:700 18px/1 var(--ff);letter-spacing:.02em;padding:18px 40px;border-radius:999px;box-shadow:0 14px 36px -12px rgba(237,63,16,.85);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.intro__btn.is-held{transform:scale(.98)}
+.intro__hint{margin:0;max-width:28ch;text-align:center;color:var(--cream-dim);font-size:15px}
