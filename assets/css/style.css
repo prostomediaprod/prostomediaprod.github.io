@@ -255,10 +255,14 @@ button{font:inherit;color:inherit}
 
 /* homepage hold-to-draw intro */
 body.intro-on{overflow:hidden}
-.intro{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px 16px calc(24px + env(safe-area-inset-bottom));background:#161919;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:opacity .6s ease}
-.intro.is-done{opacity:0;pointer-events:none}
-.intro__stage{width:min(680px,92vw);max-height:58svh}
-.intro__stage canvas{width:100%;height:auto;max-height:58svh;display:block}
+.intro{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px 16px calc(24px + env(safe-area-inset-bottom));background:transparent;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.intro__veil{position:absolute;inset:0;background:#161919;transition:opacity .78s ease}
+.intro.is-reveal .intro__veil{opacity:0}
+.intro__stage{position:relative;z-index:1;width:min(680px,92vw)}
+.intro__stage canvas{width:100%;height:auto;display:block}
+.intro__btn,.intro__hint{position:relative;z-index:1}
+.intro.is-reveal .intro__btn,.intro.is-reveal .intro__hint{opacity:0;transition:opacity .18s ease}
 .intro__btn{appearance:none;border:0;cursor:pointer;color:#fff;background:linear-gradient(120deg,#ed3f10 0%,#f40000 100%);font:700 18px/1 var(--ff);letter-spacing:.02em;padding:18px 40px;border-radius:999px;box-shadow:0 14px 36px -12px rgba(237,63,16,.85);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .intro__btn.is-held{transform:scale(.98)}
 .intro__hint{margin:0;max-width:28ch;text-align:center;color:var(--cream-dim);font-size:15px}
+.intro__flyer{position:fixed;z-index:140;margin:0;max-width:none;max-height:none;pointer-events:none;filter:drop-shadow(0 10px 40px rgba(0,0,0,.55));will-change:transform}
