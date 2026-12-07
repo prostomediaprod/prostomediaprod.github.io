@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Счёт для ПроДрон</title>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+.inv{background:#161919;color:#fcecd8}
+.inv a{color:inherit}
+.sheet{width:min(920px,100%);margin:0 auto;padding:28px 20px 48px}
+.inv__head{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.inv__logo{height:64px;width:auto;flex:none}
+.inv__head h1{margin:0;text-align:right;font:800 clamp(18px,3.2vw,32px)/1.15 Unbounded,system-ui,sans-serif;letter-spacing:-.01em}
+.inv__date{margin:22px 0 28px;color:rgba(252,236,216,.68);font-weight:600}
+.inv table{width:100%;border-collapse:collapse}
+.inv th,.inv td{text-align:left;vertical-align:top;padding:14px 12px;border-bottom:1px solid rgba(252,236,216,.12)}
+.inv th{font:700 12px/1 Unbounded,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ed3f10}
+.inv td.num{white-space:nowrap;text-align:right;font-weight:700}
+.inv__totals{margin:22px 0 8px;display:grid;gap:8px;justify-items:end}
+.inv__totals p{margin:0}
+.inv__due{font:800 clamp(18px,2.4vw,24px)/1.3 Unbounded,system-ui,sans-serif;color:#fff;background:linear-gradient(120deg,#ed3f10,#f40000);padding:12px 16px;border-radius:14px}
+.inv__note{margin:22px 0 32px;max-width:68ch;color:rgba(252,236,216,.82)}
+.inv h2{margin:0 0 14px;font:800 22px/1.2 Unbounded,system-ui,sans-serif}
+.req{display:grid;gap:10px;margin:0;padding:0}
+.req__row{display:grid;grid-template-columns:minmax(140px,220px) 1fr auto;gap:10px 14px;align-items:center;background:#1d2121;border:1px solid rgba(252,236,216,.12);border-radius:14px;padding:12px 14px}
+.req dt{margin:0;font:700 12px/1.3 Unbounded,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#ed3f10}
+.req dd{margin:0;overflow-wrap:anywhere}
+.inv__copy{border:0;cursor:pointer;border-radius:999px;padding:8px 12px;background:rgba(252,236,216,.08);color:#fcecd8;font:700 13px/1 Manrope,system-ui,sans-serif;box-shadow:inset 0 0 0 1px rgba(252,236,216,.28)}
+.inv__copy:hover{background:rgba(252,236,216,.16)}
+.inv__foot{margin-top:36px;padding-top:18px;border-top:1px solid rgba(252,236,216,.12);display:flex;flex-wrap:wrap;gap:10px 22px;color:rgba(252,236,216,.82)}
+.inv__foot a{font-weight:700;text-decoration:none;border-bottom:2px solid #ed3f10}
+@media(max-width:640px){
+  .inv__logo{height:46px}
+  .req__row{grid-template-columns:1fr auto;align-items:start}
+  .req dt{grid-column:1 / -1}
+  .inv td.num{white-space:normal}
+}
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body.inv{background:#fff!important;color:#161919!important;overflow:visible!important}
+  .sheet{max-width:none;padding:0}
+  .inv__logo{height:48px;filter:none}
+  .inv__head h1,.inv__due{color:#161919;background:none;padding:0}
+  .inv__due{font-size:16pt}
+  .inv__date,.inv__note,.inv__foot,.req dd{color:#161919}
+  .inv th{color:#ed3f10}
+  .inv th,.inv td{border-bottom:1px solid #ccc;padding:8px 6px}
+  .req__row{background:#fff;border:1px solid #ccc;break-inside:avoid}
+  .inv__copy{display:none!important}
+  .inv__foot a{border:0}
+  a[href]::after{content:""}
+}
+</style>
+</head>
+<body class="inv">
+<main class="sheet">
+  <header class="inv__head">
+    <img class="inv__logo" src="assets/img/logo.webp" width="720" height="447" alt="ПРОСТО медиапродакшен">
+    <h1>Счёт для ПроДрон</h1>
+  </header>
+  <p class="inv__date">7 декабря 2026</p>
+
+  <table>
+    <thead>
+      <tr><th>Описание</th><th class="num">Сумма</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Октябрьская съёмка и монтаж инструкции по пересборке</td>
+        <td class="num">25 000 ₽</td>
+      </tr>
+      <tr>
+        <td>1. Перемонтаж ролика с выставки с заменой устройства через ИИ</td>
+        <td class="num">12 500 ₽</td>
+      </tr>
+      <tr>
+        <td>2. Эдит дрона-перехватчика до 1 минуты, с двумя кругами правок</td>
+        <td class="num">7 500 ₽</td>
+      </tr>
+      <tr>
+        <td>3. Ресайз, оптимизация и подгонка логотипа в трех роликах (выставка)</td>
+        <td class="num">2 500 ₽</td>
+      </tr>
+      <tr>
+        <td>4. Вырезка и подготовка фото РЭБ в PNG на белом фоне</td>
+        <td class="num">10 000 ₽</td>
+      </tr>
+      <tr>
+        <td>5. Эффекты, графика, Генерации ИИ, токены и подписки</td>
+        <td class="num">10 000 ₽</td>
+      </tr>
+      <tr>
+        <td>6. Ролик для метрики: 20 пролётов, синхронизация видео с телеметрией и анимация расстояния, 45 минут</td>
+        <td class="num">45 000 ₽</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="inv__totals">
+    <p>Итого: 112 500 ₽</p>
+    <p class="inv__due">К оплате с налогом самозанятого 6%: 119 700 ₽</p>
+  </div>
+
+  <p class="inv__note">Исполнитель — Теплухин Владислав Иванович, самозанятый (плательщик налога на профессиональный доход), НДС не облагается.</p>
+
+  <section>
+    <h2>Реквизиты для оплаты</h2>
+    <dl class="req">
+      <div class="req__row">
+        <dt>Получатель</dt>
+        <dd>Теплухин Владислав Иванович</dd>
+        <button class="inv__copy" type="button" data-copy="Теплухин Владислав Иванович">Копировать</button>
+      </div>
+      <div class="req__row">
+        <dt>Номер счёта</dt>
+        <dd>40817810000036918976</dd>
+        <button class="inv__copy" type="button" data-copy="40817810000036918976">Копировать</button>
+      </div>
+      <div class="req__row">
+        <dt>БИК</dt>
+        <dd>044525974</dd>
+        <button class="inv__copy" type="button" data-copy="044525974">Копировать</button>
+      </div>
+      <div class="req__row">
+        <dt>Банк-получатель</dt>
+        <dd>АО «ТБанк»</dd>
+        <button class="inv__copy" type="button" data-copy="АО «ТБанк»">Копировать</button>
+      </div>
+      <div class="req__row">
+        <dt>Корр. счёт</dt>
+        <dd>30101810145250000974</dd>
+        <button class="inv__copy" type="button" data-copy="30101810145250000974">Копировать</button>
+      </div>
+      <div class="req__row">
+        <dt>ИНН банка</dt>
+        <dd>7710140679</dd>
+        <button class="inv__copy" type="button" data-copy="7710140679">Копировать</button>
+      </div>
+      <div class="req__row">
+        <dt>КПП банка</dt>
+        <dd>771301001</dd>
+        <button class="inv__copy" type="button" data-copy="771301001">Копировать</button>
+      </div>
+      <div class="req__row">
+        <dt>Назначение платежа</dt>
+        <dd>Перевод средств по договору № 5413299990 Теплухин Владислав Иванович НДС не облагается</dd>
+        <button class="inv__copy" type="button" data-copy="Перевод средств по договору № 5413299990 Теплухин Владислав Иванович НДС не облагается">Копировать</button>
+      </div>
+    </dl>
+  </section>
+
+  <footer class="inv__foot">
+    <a href="https://t.me/prostomediaprod">Telegram @prostomediaprod</a>
+    <a href="tel:+79615955605">+7 961 595-56-05</a>
+  </footer>
+</main>
+<script>
+document.querySelectorAll('.inv__copy').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var text=btn.getAttribute('data-copy');
+    var done=function(){
+      var prev=btn.textContent;
+      btn.textContent='Скопировано';
+      setTimeout(function(){btn.textContent=prev}, 1400);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){fallback()});
+    }else fallback();
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
